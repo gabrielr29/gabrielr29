@@ -42,18 +42,24 @@
 
 ---
 
-### 🏆 Proyecto Destacado: **MensuGest** *(Repositorio Privado)*
+### 🏆 Proyecto Destacado: [**MensuGest**](https://github.com/gabrielr29/Mensugest-portfolio) *(Código Público · Portafolio)*
 
 > **Sistema Integral de Gestión Administrativa, Cobranza y Facturación** (`Java` · `Swing` · `MariaDB` · `JDBC` · `JasperReports`)  
-> Iniciado como trabajo de grado en Ingeniería de Sistemas (2024) y evolucionado mediante refactorizaciones continuas (2025–2026) para sustituir software heredado por una plataforma unificada de control administrativo y financiero.
+> Iniciado como trabajo de grado en Ingeniería de Sistemas (2024) y evolucionado mediante refactorizaciones continuas (2025–2026) para sustituir software heredado por una plataforma unificada de control administrativo y financiero. Disponible en versión limpia de portafolio con `schema.sql` + `seed.sql` y licencia **MIT**.
 
 - **Arquitectura en Capas y Ventana Única:** Refactorización de múltiples formularios independientes hacia una arquitectura estructurada (`vista` / `controlador` / `manager` / `DAO` / `models`) con navegación por pila (`CardLayout`), acceso JDBC centralizado y control de permisos por roles (3 niveles).
-- **Cobranza, Planes por Lote y Facturación Multi-Modal:** Gestión de matrículas, asignación masiva de planes de pago, historial de tasas cambiarias (BCV), facturación de **Contado / Abono / Crédito** con prorrateo por cuota, trazabilidad detallada (`factura_cuota`) y detección en tiempo real de morosidad e inconsistencias.
-- **Seguridad, Auditoría y Reportes:** Cifrado de contraseñas con **PBKDF2-HMAC-SHA256** (sal aleatoria y comparación en tiempo constante), bitácora transaccional para operaciones críticas (`registro_auditoria`), y generación de facturas y constancias PDF mediante **JasperReports**.
+- **Cobranza, Planes por Lote y Facturación Multi-Modal:** Gestión de matrículas, asignación masiva de planes de pago, sincronización controlada de plantillas, historial de tasas cambiarias (BCV), facturación de **Contado / Abono / Crédito** con prorrateo por cuota, trazabilidad detallada (`factura_cuota`) y detección en tiempo real de morosidad e inconsistencias.
+- **Seguridad, Integridad Fiscal y Reportes:** Cifrado de contraseñas con **PBKDF2-HMAC-SHA256** (sal aleatoria y comparación en tiempo constante), blindaje fiscal contra borrado en cascada de facturas (`ON DELETE RESTRICT`), bitácora transaccional para operaciones críticas (`registro_auditoria`), y generación de facturas y constancias PDF mediante **JasperReports 7**.
+
+<p align="left">
+  <a href="https://github.com/gabrielr29/Mensugest-portfolio">
+    <img src="https://img.shields.io/badge/GitHub-Ver_Repositorio_MensuGest-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver MensuGest en GitHub" />
+  </a>
+</p>
 
 ---
 
-### 🔒 Otros Proyectos Privados & En Producción
+### 🔒 Proyectos Privados & En Producción
 
 > Por acuerdos de confidencialidad con clientes y empresas, el código fuente de estas soluciones se mantiene privado.
 
@@ -68,6 +74,7 @@
 
 | Repositorio | Descripción | Stack |
 |---|---|---|
+| **[Mensugest-portfolio](https://github.com/gabrielr29/Mensugest-portfolio)** | Sistema de escritorio de gestión administrativa, cobranza, facturación multi-modal (BCV), reportes PDF, auditoría y seguridad PBKDF2. | `Java` `Swing` `MariaDB` `JDBC` `JasperReports` |
 | **[PruebaTWebConLogin](https://github.com/gabrielr29/PruebaTWebConLogin)** | Aplicación web con autenticación (login) y dashboard de datos. | `ASP.NET` `MySQL Express` `HTML/CSS` |
 | **[C-and-C-plus-plus-Exercises](https://github.com/gabrielr29/C-and-C-plus-plus-Exercises)** | Recopilación de ejercicios de programación publicados en Hive.blog (`@gabrielr29`). | `C` `C++` |
 | **[Curso-profesional-de-C-AzulSchool](https://github.com/gabrielr29/Curso-profesional-de-C-AzulSchool)** | Proyectos y prácticas desarrolladas en C++. | `C++` |
